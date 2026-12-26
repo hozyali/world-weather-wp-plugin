@@ -9,7 +9,7 @@ jobs:
     env:
       SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
       SVN_URL: https://plugins.svn.wordpress.org/worldweatherweb-climate-widget
-      VERSION: "1.0.1"
+      VERSION: "1.0.2"
     steps:
       - name: Check secret exists
         run: |
@@ -35,6 +35,11 @@ jobs:
             base64 -d "$f" > "decoded-assets/$(basename "$f" .b64)"
           done
           rsync -a --delete --exclude '.svn' plugin/ wporg-svn/trunk/
+          # WordPress.org build must stay guideline-safe: credit strictly
+          # opt-in (off by default), unlike the GitHub build default.
+          sed -i "s/define( 'WWW_CLIMATE_WIDGET_CREDIT_DEFAULT', 'yes' );/define( 'WWW_CLIMATE_WIDGET_CREDIT_DEFAULT', 'no' );/" wporg-svn/trunk/worldweatherweb-climate-widget.php
+          grep -q "define( 'WWW_CLIMATE_WIDGET_CREDIT_DEFAULT', 'no' );" wporg-svn/trunk/worldweatherweb-climate-widget.php || { echo "::error::Credit-default transform failed; refusing to deploy a non-opt-in build to WordPress.org."; exit 1; }
+          if grep -q "define( 'WWW_CLIMATE_WIDGET_CREDIT_DEFAULT', 'yes' );" wporg-svn/trunk/worldweatherweb-climate-widget.php; then echo "::error::GitHub credit default leaked into SVN trunk."; exit 1; fi
           rsync -a --delete --exclude '.svn' decoded-assets/ wporg-svn/assets/
           cd wporg-svn
           svn add --force trunk assets
