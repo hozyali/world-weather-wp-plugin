@@ -2,6 +2,12 @@ name: Deploy to WordPress.org SVN
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'plugin/**'
+      - 'assets/**'
+      - '.github/workflows/deploy-svn.yml'
 
 jobs:
   deploy:
