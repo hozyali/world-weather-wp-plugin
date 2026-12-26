@@ -1,0 +1,1108 @@
+[
+ {
+  "slug": "alaska",
+  "name": "Alaska",
+  "label": "Alaska, United States",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "algarve",
+  "name": "Algarve",
+  "label": "Algarve, Portugal",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "amalfi",
+  "name": "Amalfi",
+  "label": "Amalfi, Italy",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "amsterdam",
+  "name": "Amsterdam",
+  "label": "Amsterdam, Netherlands",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "antalya",
+  "name": "Antalya",
+  "label": "Antalya, Turkey",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "argentina",
+  "name": "Argentina",
+  "label": "Argentina",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "arizona",
+  "name": "Arizona",
+  "label": "Arizona, United States",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "auckland",
+  "name": "Auckland",
+  "label": "Auckland, New Zealand",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "australia",
+  "name": "Australia",
+  "label": "Australia",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "austria",
+  "name": "Austria",
+  "label": "Austria",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "bali",
+  "name": "Bali",
+  "label": "Bali, Indonesia",
+  "best_month": 8,
+  "best_month_name": "August"
+ },
+ {
+  "slug": "bangkok",
+  "name": "Bangkok",
+  "label": "Bangkok, Thailand",
+  "best_month": 12,
+  "best_month_name": "December"
+ },
+ {
+  "slug": "barcelona",
+  "name": "Barcelona",
+  "label": "Barcelona, Spain",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "beijing",
+  "name": "Beijing",
+  "label": "Beijing, China",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "bergen",
+  "name": "Bergen",
+  "label": "Bergen, Norway",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "berlin",
+  "name": "Berlin",
+  "label": "Berlin, Germany",
+  "best_month": 8,
+  "best_month_name": "August"
+ },
+ {
+  "slug": "bogota",
+  "name": "Bogota",
+  "label": "Bogota, Colombia",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "bora-bora",
+  "name": "Bora Bora",
+  "label": "Bora Bora, French Polynesia",
+  "best_month": 8,
+  "best_month_name": "August"
+ },
+ {
+  "slug": "brazil",
+  "name": "Brazil",
+  "label": "Brazil",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "brisbane",
+  "name": "Brisbane",
+  "label": "Brisbane, Australia",
+  "best_month": 9,
+  "best_month_name": "September"
+ },
+ {
+  "slug": "brussels",
+  "name": "Brussels",
+  "label": "Brussels, Belgium",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "budapest",
+  "name": "Budapest",
+  "label": "Budapest, Hungary",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "buenos-aires",
+  "name": "Buenos Aires",
+  "label": "Buenos Aires, Argentina",
+  "best_month": 11,
+  "best_month_name": "November"
+ },
+ {
+  "slug": "cairo",
+  "name": "Cairo",
+  "label": "Cairo, Egypt",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "calgary",
+  "name": "Calgary",
+  "label": "Calgary, Canada",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "cali",
+  "name": "Cali",
+  "label": "Cali, Colombia",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "california",
+  "name": "California",
+  "label": "California, United States",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "canada",
+  "name": "Canada",
+  "label": "Canada",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "cape-town",
+  "name": "Cape Town",
+  "label": "Cape Town, South Africa",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "cappadocia",
+  "name": "Cappadocia",
+  "label": "Cappadocia, Turkey",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "casablanca",
+  "name": "Casablanca",
+  "label": "Casablanca, Morocco",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "chiang-mai",
+  "name": "Chiang Mai",
+  "label": "Chiang Mai, Thailand",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "chicago",
+  "name": "Chicago",
+  "label": "Chicago, United States",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "chile",
+  "name": "Chile",
+  "label": "Chile",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "china",
+  "name": "China",
+  "label": "China",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "colombia",
+  "name": "Colombia",
+  "label": "Colombia",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "colorado",
+  "name": "Colorado",
+  "label": "Colorado, United States",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "copenhagen",
+  "name": "Copenhagen",
+  "label": "Copenhagen, Denmark",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "crete",
+  "name": "Crete",
+  "label": "Crete, Greece",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "croatia",
+  "name": "Croatia",
+  "label": "Croatia",
+  "best_month": 8,
+  "best_month_name": "August"
+ },
+ {
+  "slug": "da-nang",
+  "name": "Da Nang",
+  "label": "Da Nang, Vietnam",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "dallas",
+  "name": "Dallas",
+  "label": "Dallas, United States",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "delhi",
+  "name": "Delhi",
+  "label": "Delhi, India",
+  "best_month": 11,
+  "best_month_name": "November"
+ },
+ {
+  "slug": "dubai",
+  "name": "Dubai",
+  "label": "Dubai, United Arab Emirates",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "dublin",
+  "name": "Dublin",
+  "label": "Dublin, Ireland",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "dubrovnik",
+  "name": "Dubrovnik",
+  "label": "Dubrovnik, Croatia",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "edinburgh",
+  "name": "Edinburgh",
+  "label": "Edinburgh, United Kingdom",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "egypt",
+  "name": "Egypt",
+  "label": "Egypt",
+  "best_month": 3,
+  "best_month_name": "March"
+ },
+ {
+  "slug": "florence",
+  "name": "Florence",
+  "label": "Florence, Italy",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "florida",
+  "name": "Florida",
+  "label": "Florida, United States",
+  "best_month": 3,
+  "best_month_name": "March"
+ },
+ {
+  "slug": "france",
+  "name": "France",
+  "label": "France",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "georgia",
+  "name": "Georgia",
+  "label": "Georgia, United States",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "germany",
+  "name": "Germany",
+  "label": "Germany",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "granada",
+  "name": "Granada",
+  "label": "Granada, Spain",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "greece",
+  "name": "Greece",
+  "label": "Greece",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "guadalajara",
+  "name": "Guadalajara",
+  "label": "Guadalajara, Mexico",
+  "best_month": 3,
+  "best_month_name": "March"
+ },
+ {
+  "slug": "hanoi",
+  "name": "Hanoi",
+  "label": "Hanoi, Vietnam",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "hawaii",
+  "name": "Hawaii",
+  "label": "Hawaii, United States",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "helsinki",
+  "name": "Helsinki",
+  "label": "Helsinki, Finland",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "ho-chi-minh-city",
+  "name": "Ho Chi Minh City",
+  "label": "Ho Chi Minh City, Vietnam",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "hong-kong",
+  "name": "Hong Kong",
+  "label": "Hong Kong",
+  "best_month": 11,
+  "best_month_name": "November"
+ },
+ {
+  "slug": "houston",
+  "name": "Houston",
+  "label": "Houston, United States",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "ibiza",
+  "name": "Ibiza",
+  "label": "Ibiza, Spain",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "iceland",
+  "name": "Iceland",
+  "label": "Iceland",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "illinois",
+  "name": "Illinois",
+  "label": "Illinois, United States",
+  "best_month": 9,
+  "best_month_name": "September"
+ },
+ {
+  "slug": "india",
+  "name": "India",
+  "label": "India",
+  "best_month": 11,
+  "best_month_name": "November"
+ },
+ {
+  "slug": "indonesia",
+  "name": "Indonesia",
+  "label": "Indonesia",
+  "best_month": 8,
+  "best_month_name": "August"
+ },
+ {
+  "slug": "ireland",
+  "name": "Ireland",
+  "label": "Ireland",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "istanbul",
+  "name": "Istanbul",
+  "label": "Istanbul, Turkey",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "italy",
+  "name": "Italy",
+  "label": "Italy",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "japan",
+  "name": "Japan",
+  "label": "Japan",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "krakow",
+  "name": "Krakow",
+  "label": "Krakow, Poland",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "kuala-lumpur",
+  "name": "Kuala Lumpur",
+  "label": "Kuala Lumpur, Malaysia",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "kyoto",
+  "name": "Kyoto",
+  "label": "Kyoto, Japan",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "lima",
+  "name": "Lima",
+  "label": "Lima, Peru",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "lisbon",
+  "name": "Lisbon",
+  "label": "Lisbon, Portugal",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "london",
+  "name": "London",
+  "label": "London, United Kingdom",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "los-angeles",
+  "name": "Los Angeles",
+  "label": "Los Angeles, United States",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "madeira",
+  "name": "Madeira",
+  "label": "Madeira, Portugal",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "madrid",
+  "name": "Madrid",
+  "label": "Madrid, Spain",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "malaga",
+  "name": "Malaga",
+  "label": "Malaga, Spain",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "malaysia",
+  "name": "Malaysia",
+  "label": "Malaysia",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "mallorca",
+  "name": "Mallorca",
+  "label": "Mallorca, Spain",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "manila",
+  "name": "Manila",
+  "label": "Manila, Philippines",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "marrakech",
+  "name": "Marrakech",
+  "label": "Marrakech, Morocco",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "massachusetts",
+  "name": "Massachusetts",
+  "label": "Massachusetts, United States",
+  "best_month": 8,
+  "best_month_name": "August"
+ },
+ {
+  "slug": "medellin",
+  "name": "Medellin",
+  "label": "Medellin, Colombia",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "melbourne",
+  "name": "Melbourne",
+  "label": "Melbourne, Australia",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "mexico",
+  "name": "Mexico",
+  "label": "Mexico",
+  "best_month": 3,
+  "best_month_name": "March"
+ },
+ {
+  "slug": "mexico-city",
+  "name": "Mexico City",
+  "label": "Mexico City, Mexico",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "milan",
+  "name": "Milan",
+  "label": "Milan, Italy",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "monaco",
+  "name": "Monaco",
+  "label": "Monaco",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "montana",
+  "name": "Montana",
+  "label": "Montana, United States",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "montreal",
+  "name": "Montreal",
+  "label": "Montreal, Canada",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "morocco",
+  "name": "Morocco",
+  "label": "Morocco",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "mumbai",
+  "name": "Mumbai",
+  "label": "Mumbai, India",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "munich",
+  "name": "Munich",
+  "label": "Munich, Germany",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "mykonos",
+  "name": "Mykonos",
+  "label": "Mykonos, Greece",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "naples",
+  "name": "Naples",
+  "label": "Naples, Italy",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "netherlands",
+  "name": "Netherlands",
+  "label": "Netherlands",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "nevada",
+  "name": "Nevada",
+  "label": "Nevada, United States",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "new-york-city",
+  "name": "New York City",
+  "label": "New York City, United States",
+  "best_month": 9,
+  "best_month_name": "September"
+ },
+ {
+  "slug": "new-york",
+  "name": "New York",
+  "label": "New York, United States",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "new-zealand",
+  "name": "New Zealand",
+  "label": "New Zealand",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "nice",
+  "name": "Nice",
+  "label": "Nice, France",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "north-carolina",
+  "name": "North Carolina",
+  "label": "North Carolina, United States",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "norway",
+  "name": "Norway",
+  "label": "Norway",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "oregon",
+  "name": "Oregon",
+  "label": "Oregon, United States",
+  "best_month": 8,
+  "best_month_name": "August"
+ },
+ {
+  "slug": "osaka",
+  "name": "Osaka",
+  "label": "Osaka, Japan",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "oslo",
+  "name": "Oslo",
+  "label": "Oslo, Norway",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "paris",
+  "name": "Paris",
+  "label": "Paris, France",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "peru",
+  "name": "Peru",
+  "label": "Peru",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "philadelphia",
+  "name": "Philadelphia",
+  "label": "Philadelphia, United States",
+  "best_month": 9,
+  "best_month_name": "September"
+ },
+ {
+  "slug": "philippines",
+  "name": "Philippines",
+  "label": "Philippines",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "phoenix",
+  "name": "Phoenix",
+  "label": "Phoenix, United States",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "phuket",
+  "name": "Phuket",
+  "label": "Phuket, Thailand",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "porto",
+  "name": "Porto",
+  "label": "Porto, Portugal",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "portugal",
+  "name": "Portugal",
+  "label": "Portugal",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "positano",
+  "name": "Positano",
+  "label": "Positano, Italy",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "prague",
+  "name": "Prague",
+  "label": "Prague, Czechia",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "reykjavik",
+  "name": "Reykjavik",
+  "label": "Reykjavik, Iceland",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "rio-de-janeiro",
+  "name": "Rio de Janeiro",
+  "label": "Rio de Janeiro, Brazil",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "rome",
+  "name": "Rome",
+  "label": "Rome, Italy",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "san-antonio",
+  "name": "San Antonio",
+  "label": "San Antonio, United States",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "san-diego",
+  "name": "San Diego",
+  "label": "San Diego, United States",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "santiago",
+  "name": "Santiago",
+  "label": "Santiago, Chile",
+  "best_month": 1,
+  "best_month_name": "January"
+ },
+ {
+  "slug": "santorini",
+  "name": "Santorini",
+  "label": "Santorini, Greece",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "sapporo",
+  "name": "Sapporo",
+  "label": "Sapporo, Japan",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "seoul",
+  "name": "Seoul",
+  "label": "Seoul, South Korea",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "seville",
+  "name": "Seville",
+  "label": "Seville, Spain",
+  "best_month": 5,
+  "best_month_name": "May"
+ },
+ {
+  "slug": "shanghai",
+  "name": "Shanghai",
+  "label": "Shanghai, China",
+  "best_month": 10,
+  "best_month_name": "October"
+ },
+ {
+  "slug": "singapore",
+  "name": "Singapore",
+  "label": "Singapore",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "south-africa",
+  "name": "South Africa",
+  "label": "South Africa",
+  "best_month": 9,
+  "best_month_name": "September"
+ },
+ {
+  "slug": "south-carolina",
+  "name": "South Carolina",
+  "label": "South Carolina, United States",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "south-korea",
+  "name": "South Korea",
+  "label": "South Korea",
+  "best_month": 10,
+  "best_month_name": "October"
+ },
+ {
+  "slug": "spain",
+  "name": "Spain",
+  "label": "Spain",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "split",
+  "name": "Split",
+  "label": "Split, Croatia",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "stockholm",
+  "name": "Stockholm",
+  "label": "Stockholm, Sweden",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "sweden",
+  "name": "Sweden",
+  "label": "Sweden",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "sydney",
+  "name": "Sydney",
+  "label": "Sydney, Australia",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "taipei",
+  "name": "Taipei",
+  "label": "Taipei, Taiwan",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "taiwan",
+  "name": "Taiwan",
+  "label": "Taiwan",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "tenerife",
+  "name": "Tenerife",
+  "label": "Tenerife, Spain",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "tennessee",
+  "name": "Tennessee",
+  "label": "Tennessee, United States",
+  "best_month": 9,
+  "best_month_name": "September"
+ },
+ {
+  "slug": "texas",
+  "name": "Texas",
+  "label": "Texas, United States",
+  "best_month": 4,
+  "best_month_name": "April"
+ },
+ {
+  "slug": "thailand",
+  "name": "Thailand",
+  "label": "Thailand",
+  "best_month": 12,
+  "best_month_name": "December"
+ },
+ {
+  "slug": "tokyo",
+  "name": "Tokyo",
+  "label": "Tokyo, Japan",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "toronto",
+  "name": "Toronto",
+  "label": "Toronto, Canada",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "turkey",
+  "name": "Turkey",
+  "label": "Turkey",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "united-arab-emirates",
+  "name": "United Arab Emirates",
+  "label": "United Arab Emirates",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "united-kingdom",
+  "name": "United Kingdom",
+  "label": "United Kingdom",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "utah",
+  "name": "Utah",
+  "label": "Utah, United States",
+  "best_month": 8,
+  "best_month_name": "August"
+ },
+ {
+  "slug": "valencia",
+  "name": "Valencia",
+  "label": "Valencia, Spain",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "venice",
+  "name": "Venice",
+  "label": "Venice, Italy",
+  "best_month": 6,
+  "best_month_name": "June"
+ },
+ {
+  "slug": "vienna",
+  "name": "Vienna",
+  "label": "Vienna, Austria",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "vietnam",
+  "name": "Vietnam",
+  "label": "Vietnam",
+  "best_month": 2,
+  "best_month_name": "February"
+ },
+ {
+  "slug": "washington",
+  "name": "Washington",
+  "label": "Washington, United States",
+  "best_month": 7,
+  "best_month_name": "July"
+ },
+ {
+  "slug": "wyoming",
+  "name": "Wyoming",
+  "label": "Wyoming, United States",
+  "best_month": 7,
+  "best_month_name": "July"
+ }
+]
