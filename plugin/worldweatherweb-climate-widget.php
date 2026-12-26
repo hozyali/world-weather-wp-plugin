@@ -3,7 +3,7 @@
  * Plugin Name:       WorldWeatherWeb Climate Widget
  * Plugin URI:        https://worldweatherweb.com/widget/
  * Description:       Add a free month-by-month climate card (temperatures, rain days, visit score) for 158 travel destinations to any post or page.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Author:            WorldWeatherWeb
  * Author URI:        https://worldweatherweb.com/
  * License:           GPLv2 or later
@@ -19,8 +19,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-define( 'WWW_CLIMATE_WIDGET_VERSION', '1.0.1' );
+define( 'WWW_CLIMATE_WIDGET_VERSION', '1.0.2' );
 define( 'WWW_CLIMATE_WIDGET_SERVICE', 'https://worldweatherweb.com' );
+// GitHub build: credit link ON by default (site owner can turn it off anytime
+// in Settings -> Climate Widget). The WordPress.org SVN deploy workflow
+// rewrites this to 'no' so the directory build stays strictly opt-in.
+define( 'WWW_CLIMATE_WIDGET_CREDIT_DEFAULT', 'yes' );
 
 /**
  * Bundled destination list (slug, name, label, best month).
@@ -53,6 +57,19 @@ function www_climate_widget_destinations() {
 }
 
 /**
+ * Default credit-link preference for this build ('yes' or 'no').
+ *
+ * Filterable so site owners/developers can override the build default.
+ *
+ * @return string
+ */
+function www_climate_widget_credit_default() {
+	$default = defined( 'WWW_CLIMATE_WIDGET_CREDIT_DEFAULT' ) ? WWW_CLIMATE_WIDGET_CREDIT_DEFAULT : 'no';
+	$default = apply_filters( 'www_climate_widget_credit_default', $default );
+	return 'yes' === $default ? 'yes' : 'no';
+}
+
+/**
  * Plugin settings with defaults.
  *
  * @return array{destination:string,size:string,credit:string}
@@ -61,7 +78,7 @@ function www_climate_widget_settings() {
 	$defaults = array(
 		'destination' => 'bali',
 		'size'        => 'article',
-		'credit'      => 'no',
+		'credit'      => www_climate_widget_credit_default(),
 	);
 	$saved    = get_option( 'www_climate_widget_settings', array() );
 	if ( ! is_array( $saved ) ) {
@@ -110,7 +127,7 @@ function www_climate_widget_sanitize_atts( $atts ) {
  * Render the widget embed markup.
  *
  * The placeholder div contains fallback text (plus the attribution link
- * only when the owner opted in to the credit) so something useful exists
+ * only when the credit is enabled) so something useful exists
  * in the page HTML even before/without JavaScript. The service script
  * then replaces it with the interactive card.
  *
@@ -144,8 +161,8 @@ function www_climate_widget_render( $atts ) {
 		$dest['best_month_name']
 	);
 
-	// Credit link is opt-in (off by default): only render the attribution
-	// link when the site owner enabled it; otherwise plain fallback text.
+	// Only render the attribution link when the credit is enabled;
+	// otherwise plain fallback text.
 	$fallback = $clean['credit']
 		? sprintf( '<a href="%1$s">%2$s</a>', esc_url( $guide_url ), esc_html( $link_text ) )
 		: esc_html( $link_text );
@@ -160,7 +177,7 @@ function www_climate_widget_render( $atts ) {
 }
 
 /**
- * Shortcode: [worldweatherweb destination="bali" size="article" credit="yes"] (credit link is opt-in, off by default)
+ * Shortcode: [worldweatherweb destination="bali" size="article" credit="yes"]
  *
  * @param array|string $atts Shortcode attributes.
  * @return string
@@ -226,7 +243,7 @@ function www_climate_widget_register_block() {
 				),
 				'credit'      => array(
 					'type'    => 'boolean',
-					'default' => false,
+					'default' => 'yes' === www_climate_widget_credit_default(),
 				),
 			),
 		)
@@ -261,7 +278,7 @@ function www_climate_widget_register_settings() {
 			'default'           => array(
 				'destination' => 'bali',
 				'size'        => 'article',
-				'credit'      => 'no',
+				'credit'      => www_climate_widget_credit_default(),
 			),
 		)
 	);
@@ -347,7 +364,7 @@ function www_climate_widget_settings_page() {
 						<p class="description">
 							<?php
 							echo esc_html__(
-								'Off by default. The widget is free either way; enabling the small credit link is appreciated. You can also enable it per shortcode with credit="yes", or per block.',
+								'The widget is free either way; keeping the small credit link on is appreciated and helps other site owners find it. You can turn it off here, per shortcode with credit="no", or per block.',
 								'worldweatherweb-climate-widget'
 							);
 							?>
@@ -369,3 +386,54 @@ function www_climate_widget_settings_page() {
 	</div>
 	<?php
 }
+
+/**
+ * One-time dismissible admin notice asking for credit-link support.
+ */
+function www_climate_widget_admin_notice() {
+	if ( ! current_user_can( 'manage_options' ) ) {
+		return;
+	}
+	if ( get_option( 'www_climate_widget_notice_dismissed' ) ) {
+		return;
+	}
+	$settings     = www_climate_widget_settings();
+	$settings_url = admin_url( 'options-general.php?page=worldweatherweb-climate-widget' );
+	$dismiss_url  = wp_nonce_url(
+		admin_url( 'admin-post.php?action=www_climate_widget_dismiss_notice' ),
+		'www_climate_widget_dismiss_notice'
+	);
+	?>
+	<div class="notice notice-info">
+		<p>
+			<strong><?php echo esc_html__( 'WorldWeatherWeb Climate Widget', 'worldweatherweb-climate-widget' ); ?></strong>
+			<?php
+			if ( 'yes' === $settings['credit'] ) {
+				echo esc_html__( 'Thanks for using the free climate widget. The small “Data: WorldWeatherWeb” credit link is on — keeping it on helps other site owners find the plugin. You can change it anytime in the settings.', 'worldweatherweb-climate-widget' );
+			} else {
+				echo esc_html__( 'Thanks for using the free climate widget. Please consider turning on the small “Data: WorldWeatherWeb” credit link — it helps other site owners find the plugin, and the widget stays free either way.', 'worldweatherweb-climate-widget' );
+			}
+			?>
+		</p>
+		<p>
+			<a class="button button-primary" href="<?php echo esc_url( $settings_url ); ?>"><?php echo esc_html__( 'Open Climate Widget settings', 'worldweatherweb-climate-widget' ); ?></a>
+			<a class="button" href="<?php echo esc_url( $dismiss_url ); ?>"><?php echo esc_html__( 'Dismiss', 'worldweatherweb-climate-widget' ); ?></a>
+		</p>
+	</div>
+	<?php
+}
+add_action( 'admin_notices', 'www_climate_widget_admin_notice' );
+
+/**
+ * Persist admin-notice dismissal, then return to the previous admin page.
+ */
+function www_climate_widget_dismiss_notice() {
+	if ( ! current_user_can( 'manage_options' ) ) {
+		wp_die( esc_html__( 'You do not have permission to do this.', 'worldweatherweb-climate-widget' ) );
+	}
+	check_admin_referer( 'www_climate_widget_dismiss_notice' );
+	update_option( 'www_climate_widget_notice_dismissed', 1 );
+	wp_safe_redirect( wp_get_referer() ? wp_get_referer() : admin_url() );
+	exit;
+}
+add_action( 'admin_post_www_climate_widget_dismiss_notice', 'www_climate_widget_dismiss_notice' );

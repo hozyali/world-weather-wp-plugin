@@ -4,7 +4,7 @@ Tags: weather, climate, travel, widget, embed
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,7 +29,7 @@ Data covers 158 destinations — cities, US states and countries — and comes f
 
 **Three sizes:** in-article (600px, interactive month picker), sidebar (300px), and a compact strip for under a headline or above a booking button.
 
-**Free, credit link optional and off by default.** If you enable it (Settings → Climate Widget, per block, or `credit="yes"` in the shortcode), the card shows a small "Data: WorldWeatherWeb" credit link to the matching destination guide. It is appreciated, never required.
+**Free, credit link optional.** When enabled (Settings → Climate Widget, per block, or `credit="yes"` in the shortcode), the card shows a small "Data: WorldWeatherWeb" credit link to the matching destination guide. It is appreciated, never required, and can be turned off anytime.
 
 **Lightweight.** No account, no API key, no cookies, no tracking. The widget script and data load only on pages that contain the widget, asynchronously, so it never blocks your page.
 
@@ -64,7 +64,7 @@ The destination list used by the editor dropdown is bundled with the plugin, so 
 
 = Is there a credit link? =
 
-Only if you turn it on — it is off by default. Enable it in Settings → Climate Widget, in the block settings, or with `credit="yes"` in the shortcode. The widget is free either way; keeping the credit helps other site owners find it.
+You control it in Settings → Climate Widget, in the block settings, or with `credit="yes"` / `credit="no"` in the shortcode. The widget is free either way; keeping the credit helps other site owners find it.
 
 = Does it slow down my site or set cookies? =
 
@@ -72,9 +72,13 @@ No cookies, no tracking. The script loads asynchronously and only on pages conta
 
 = What if JavaScript is disabled? =
 
-Visitors see plain fallback text naming the destination (plus a guide link only if you enabled the credit link) instead of the interactive card.
+Visitors see plain fallback text naming the destination (plus a guide link when the credit link is enabled) instead of the interactive card.
 
 == Changelog ==
+
+= 1.0.2 =
+* Added a one-time dismissible admin notice about the optional credit link, with a link to the settings page.
+* Credit-link default is now filterable (`www_climate_widget_credit_default`).
 
 = 1.0.1 =
 * Clarified official-plugin ownership in the description.

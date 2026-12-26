@@ -32,7 +32,7 @@ Coverage: **158 destinations** — cities, US states, and countries, from Bali a
   - `strip` — slim strip for under a headline or above a booking button
 - **Settings page** — set your default destination, size, and credit-link preference under **Settings → Climate Widget**
 - **Free, no account, no API key**
-- **Credit link optional and OFF by default** — enable it only if you want to show a small "Data: WorldWeatherWeb" credit linking to the matching destination guide on [worldweatherweb.com](https://worldweatherweb.com). Appreciated, never required
+- **Credit link ON by default in this GitHub build** — a small "Data: WorldWeatherWeb" credit linking to the matching destination guide on [worldweatherweb.com](https://worldweatherweb.com). Turn it off anytime in **Settings → Climate Widget**, per block, or with `credit="no"`. (The WordPress.org build is opt-in/off by default, per directory guidelines.)
 - **Lightweight & private** — no cookies, no tracking, no fingerprinting. The widget script and data load asynchronously, only on pages that contain the widget, so it never blocks your page
 - **Graceful fallback** — visitors with JavaScript disabled see plain fallback text naming the destination
 
@@ -68,7 +68,7 @@ Edit a post or page, add the **Climate Widget** block, then choose the destinati
 |---|---|---|
 | `destination` | Any of the 158 destination slugs (e.g. `bali`, `paris`, `california`, `japan`) | Your settings default (`bali` out of the box) |
 | `size` | `article`, `sidebar`, `strip` | Your settings default (`article`) |
-| `credit` | `yes` / `no` | `no` (off) |
+| `credit` | `yes` / `no` | `yes` (on in the GitHub build; off/opt-in in the WordPress.org build) |
 
 Examples:
 
@@ -94,7 +94,7 @@ When a visitor views a page containing the widget, their browser requests `https
 ## FAQ
 
 **Is it really free?**
-Yes — the plugin and the climate data service are free, with no account or API key. The optional credit link is off by default.
+Yes — the plugin and the climate data service are free, with no account or API key. In this GitHub build the small credit link is on by default and can be turned off anytime; the WordPress.org build leaves it off unless you opt in.
 
 **Which destinations are covered?**
 158 cities, US states, and countries. See the dropdown in the block/settings, or preview them all at https://worldweatherweb.com/widget/
